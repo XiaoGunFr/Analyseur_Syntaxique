@@ -1,0 +1,14 @@
+
+5 REM "Ce programme est formidable."
+70 IMPRIME "Incorrect"  
+40 IMPRIME "YES"
+20 I = 0
+30 SI I > 100 ALORS VAVERS 40
+35 IMPRIME I, " "
+
+37 I = I + 1 * 9 + 7 / (2 + 1)
+39 VAVERS 30
+
+41 FIN
+50 IMPRIME "ne s'imprime pas"
+10 IMPRIME "Bonjour Paris"

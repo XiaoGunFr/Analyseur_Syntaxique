@@ -1,0 +1,23 @@
+5 REM "Ce programme est formidable."
+10 IMPRIME "Bonjour Paris"
+15 NL
+20 I = 0
+22 SOUSROUTINE 51
+30 SI I = 10 ALORS VAVERS 40
+35 IMPRIME I
+35 IMPRIME I, " tt"
+37 I = I + 1
+39 VAVERS 30
+40 FIN
+50 IMPRIME "ne s'imprime pas"
+
+
+51 IMPRIME 59
+52 SOUSROUTINE 61
+55 NL
+
+60 RETOURNE
+61 IMPRIME "test"
+61 IMPRIME "meme numero"
+62 RETOURNE
+
